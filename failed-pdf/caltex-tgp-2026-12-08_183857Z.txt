@@ -1,0 +1,26 @@
+Daily TGP
+Price Advice
+Current Effective Date Wed 9/12/2026
+Previous Effective Date Tue 8/12/2026
+E10 ULS Diesel PULP 95 ULP 91 PULP 98 B5
+State Location Previous Current Previous Current Previous Current Previous Current Previous Current Previous Current
+QLD Brisbane 186.74 187.86 232.27 231.82 206.37 207.76 187.18 188.43 215.31 216.76 239.20 238.75
+QLD Gladstone N/A N/A 232.67 232.10 211.38 212.72 193.63 194.93 N/A N/A N/A N/A
+QLD Mackay N/A N/A 229.82 229.36 206.71 208.08 195.72 196.94 217.97 219.38 N/A N/A
+QLD Townsville 196.22 197.32 232.51 232.04 201.87 203.23 193.80 195.03 220.83 222.25 N/A N/A
+QLD Cairns N/A N/A 236.26 235.70 213.77 215.08 198.12 199.27 N/A N/A N/A N/A
+NT Darwin N/A N/A 229.72 229.15 204.29 205.62 197.14 198.43 N/A N/A N/A N/A
+WA Perth N/A N/A 226.28 225.71 204.16 205.49 186.54 187.69 222.86 224.20 N/A N/A
+WA Port Hedland N/A N/A 237.33 236.76 N/A N/A N/A N/A N/A N/A N/A N/A
+NSW Sydney 194.12 195.24 233.23 232.77 211.84 213.27 191.46 192.71 227.81 229.26 N/A N/A
+NSW Newcastle 189.77 191.07 226.46 225.89 208.31 209.64 189.89 191.19 215.80 217.14 N/A N/A
+NSW Stolthaven N/A N/A 225.89 225.32 N/A N/A N/A N/A N/A N/A N/A N/A
+VIC Melbourne 193.65 193.27 234.65 233.64 206.32 205.95 191.02 190.64 217.99 217.64 N/A N/A
+VIC Hastings 193.72 193.43 236.13 235.23 209.36 209.09 192.85 192.56 217.57 217.31 N/A N/A
+TAS Bell Bay N/A N/A 237.31 236.75 N/A N/A 195.79 196.94 218.61 219.95 N/A N/A
+SA Adelaide N/A N/A 232.54 231.98 203.20 204.54 194.28 195.58 212.51 213.85 N/A N/A
+1. Terminal Gate Pricing (TGP) refers to loads picked up from our seaboard terminals on a spot basis of 35,000 litres or more.
+2. All prices are in Australian cents per litre and include GST.
+3. Terminal Gate Prices refer to the volume the fuel would occupy at a temperature of 15 degrees (L15).
+4. Please refer to Caltex's terms and conditions when reviewing the Terminal Gate Prices above.
+Please Visit the Caltex Website at www.caltex.com.au for detailed Terms and conditions
